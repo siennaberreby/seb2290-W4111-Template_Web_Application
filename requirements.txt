@@ -4,3 +4,5 @@ uvicorn[standard]
 pytest
 requests
 httpx>=0.27
+PyMySQL>=1.1.0
+python-dotenv>=1.0.0
